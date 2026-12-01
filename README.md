@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse AI Manga — static upgrade
 
 <img width="1271" height="898" alt="Screenshot 2026-11-17 173031" src="https://github.com/user-attachments/assets/b564788d-aedc-4bfe-8807-4af4d238f890" />
