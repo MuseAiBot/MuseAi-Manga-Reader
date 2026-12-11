@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Manga-Reader&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Manga-Reader banner" />
 # MuseAi-Manga-Reader
+
+![Manga Reader](assets/hero.svg)
 > Muse AI Manga — static upgrade A self-contained dark manga discovery and TTS-first static site intended for GitHub Pages or Cloudflare Pages/Workers. No Manus-hosted deployment and no GitHub repository are created by this package.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
